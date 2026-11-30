@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "built_at": "00:00",
  "people": [
   {
@@ -20,7 +20,7 @@
    "name": "아내 영어",
    "kid": false,
    "due_today": 54,
-   "due_week": 55,
+   "due_week": 56,
    "mature": 9,
    "cards": 70,
    "next": "나와 유나 소개하기",
@@ -31,7 +31,7 @@
    "code": "Jay-en",
    "name": "Jay 영어",
    "kid": false,
-   "due_today": 65,
+   "due_today": 67,
    "due_week": 69,
    "mature": 2,
    "cards": 72,
@@ -43,7 +43,7 @@
    "code": "Jay-id",
    "name": "Jay 인도네시아어",
    "kid": false,
-   "due_today": 20,
+   "due_today": 23,
    "due_week": 25,
    "mature": 0,
    "cards": 25,
