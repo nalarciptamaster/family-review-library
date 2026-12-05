@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "as_of": "2026-12-06",
- "built_at": "01:33",
+ "built_at": "01:56",
  "people": [
   {
    "code": "Yuna-en",
@@ -32,7 +32,7 @@
    "name": "Jay 영어",
    "kid": false,
    "due_today": 70,
-   "due_week": 73,
+   "due_week": 72,
    "mature": 3,
    "cards": 76,
    "next": "질문 받았을 때 답하고 시간 벌기",
