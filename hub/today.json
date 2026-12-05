@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "as_of": "2026-12-06",
- "built_at": "01:56",
+ "built_at": "02:15",
  "people": [
   {
    "code": "Yuna-en",
@@ -31,11 +31,11 @@
    "code": "Jay-en",
    "name": "Jay 영어",
    "kid": false,
-   "due_today": 70,
-   "due_week": 72,
+   "due_today": 75,
+   "due_week": 77,
    "mature": 3,
-   "cards": 76,
-   "next": "질문 받았을 때 답하고 시간 벌기",
+   "cards": 81,
+   "next": "회의에서 요청하기: ask·want·need + 사람 + to",
    "streak": 1,
    "url": "Jay-en.html"
   },
