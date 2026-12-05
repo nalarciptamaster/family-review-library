@@ -2,6 +2,13 @@
   "schema_version": 1,
   "items": [
     {
+      "subject": "zh",
+      "date": "2026-12-07",
+      "title": "유나 중국어",
+      "file": "zh/20261207.pdf",
+      "html": "zh/20261207.html"
+    },
+    {
       "subject": "spell-id",
       "date": "2026-12-07",
       "title": "유나 스펠링비 인니어",
