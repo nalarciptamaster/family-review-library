@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "as_of": "2026-12-06",
- "built_at": "02:15",
+ "as_of": "2026-12-07",
+ "built_at": "00:01",
  "people": [
   {
    "code": "Yuna-en",
@@ -19,7 +19,7 @@
    "code": "wife-en",
    "name": "아내 영어",
    "kid": false,
-   "due_today": 55,
+   "due_today": 56,
    "due_week": 60,
    "mature": 9,
    "cards": 70,
@@ -31,12 +31,12 @@
    "code": "Jay-en",
    "name": "Jay 영어",
    "kid": false,
-   "due_today": 75,
-   "due_week": 77,
+   "due_today": 76,
+   "due_week": 78,
    "mature": 3,
    "cards": 81,
    "next": "회의에서 요청하기: ask·want·need + 사람 + to",
-   "streak": 1,
+   "streak": 0,
    "url": "Jay-en.html"
   },
   {
