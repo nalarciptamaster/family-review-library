@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "as_of": "2026-12-08",
+ "as_of": "2026-12-09",
  "built_at": "00:00",
  "people": [
   {
    "code": "Yuna-en",
    "name": "유나 영어",
    "kid": true,
-   "due_today": 28,
+   "due_today": 30,
    "due_week": 34,
    "mature": 6,
    "cards": 34,
