@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "as_of": "2026-12-09",
- "built_at": "00:00",
+ "as_of": "2026-12-10",
+ "built_at": "00:01",
  "people": [
   {
    "code": "Yuna-en",
@@ -19,8 +19,8 @@
    "code": "wife-en",
    "name": "아내 영어",
    "kid": false,
-   "due_today": 58,
-   "due_week": 60,
+   "due_today": 59,
+   "due_week": 61,
    "mature": 9,
    "cards": 70,
    "next": "나와 유나 소개하기",
