@@ -1,18 +1,18 @@
 {
  "schema": 1,
  "as_of": "2026-12-10",
- "built_at": "09:30",
+ "built_at": "20:00",
  "people": [
   {
    "code": "Yuna-en",
    "name": "유나 영어",
    "kid": true,
-   "due_today": 30,
-   "due_week": 34,
-   "mature": 6,
-   "cards": 34,
+   "due_today": 25,
+   "due_week": 35,
+   "mature": 11,
+   "cards": 40,
    "next": "모찌에게 나를 소개해요",
-   "streak": 0,
+   "streak": 1,
    "url": "Yuna-en.html"
   },
   {
