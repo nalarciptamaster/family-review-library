@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "as_of": "2026-12-11",
- "built_at": "16:30",
+ "as_of": "2026-12-12",
+ "built_at": "00:00",
  "people": [
   {
    "code": "Yuna-en",
    "name": "유나 영어",
    "kid": true,
-   "due_today": 19,
+   "due_today": 35,
    "due_week": 42,
    "mature": 16,
    "cards": 52,
@@ -19,12 +19,12 @@
    "code": "wife-en",
    "name": "아내 영어",
    "kid": false,
-   "due_today": 54,
+   "due_today": 59,
    "due_week": 65,
    "mature": 9,
    "cards": 76,
    "next": "나와 유나 소개하기",
-   "streak": 1,
+   "streak": 0,
    "url": "wife-en.html"
   },
   {
