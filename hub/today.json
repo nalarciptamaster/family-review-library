@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "as_of": "2026-12-15",
- "built_at": "00:00",
+ "as_of": "2026-12-16",
+ "built_at": "00:03",
  "people": [
   {
    "code": "Yuna-en",
@@ -19,7 +19,7 @@
    "code": "wife-en",
    "name": "아내 영어",
    "kid": false,
-   "due_today": 59,
+   "due_today": 60,
    "due_week": 69,
    "mature": 9,
    "cards": 76,
