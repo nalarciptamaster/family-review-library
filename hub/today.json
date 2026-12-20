@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "as_of": "2026-12-20",
- "built_at": "00:18",
+ "as_of": "2026-12-21",
+ "built_at": "00:20",
  "people": [
   {
    "code": "Yuna-en",
@@ -32,7 +32,7 @@
    "name": "Jay 영어",
    "kid": false,
    "due_today": 78,
-   "due_week": 78,
+   "due_week": 80,
    "mature": 3,
    "cards": 81,
    "next": "회의에서 요청하기: ask·want·need + 사람 + to",
